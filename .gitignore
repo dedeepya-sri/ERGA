@@ -31,3 +31,20 @@ datasets/handwritten/*
 .vscode/
 .idea/
 *.swp
+
+# ERGA handwriting pilot - private student data and experiment outputs
+experiments/pilot_01/data/raw/*
+experiments/pilot_01/data/processed/*
+experiments/pilot_01/data/ground_truth/*
+experiments/pilot_01/results/*
+experiments/pilot_01/reports/*
+
+# Keep placeholder files trackable
+!experiments/pilot_01/data/raw/.gitkeep
+!experiments/pilot_01/data/processed/.gitkeep
+!experiments/pilot_01/data/ground_truth/.gitkeep
+!experiments/pilot_01/results/.gitkeep
+!experiments/pilot_01/reports/.gitkeep
+
+# Local PaddleOCR testing environment
+paddleocr-test-env/

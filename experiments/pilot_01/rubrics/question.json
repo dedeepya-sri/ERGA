@@ -1,0 +1,36 @@
+{
+  "experiment_id": "pilot_01",
+  "question_id": "pilot01_q01",
+  "subject": "Physics",
+  "grade_level": 9,
+  "topic": "Newton's Second Law of Motion",
+  "question": "Explain Newton's Second Law of Motion. Derive or state its mathematical expression, explain the terms involved, and give one suitable real-life example.",
+  "maximum_marks": 10,
+  "input_type": "handwritten_image",
+  "expected_answer_scope": [
+    "Meaning of Newton's Second Law of Motion",
+    "Relationship between force, mass and acceleration",
+    "Mathematical expression",
+    "Explanation of the variables in the expression",
+    "One suitable real-life example"
+  ],
+  "response_count": 15,
+  "response_ids": [
+    "S001",
+    "S002",
+    "S003",
+    "S004",
+    "S005",
+    "S006",
+    "S007",
+    "S008",
+    "S009",
+    "S010",
+    "S011",
+    "S012",
+    "S013",
+    "S014",
+    "S015"
+  ],
+  "status": "draft"
+}

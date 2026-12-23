@@ -1,0 +1,84 @@
+
+{
+  "rubric_id": "pilot01_physics_newtons_second_law",
+  "question_id": "pilot01_q01",
+  "subject": "Physics",
+  "topic": "Newton's Second Law of Motion",
+  "grade_level": 9,
+  "total_marks": 10,
+  "status": "draft_not_faculty_approved",
+  "scoring_levels": {
+    "supported": {
+      "marks": 2,
+      "description": "The required concept is correctly and sufficiently explained."
+    },
+    "partially_supported": {
+      "marks": 1,
+      "description": "The concept is present but incomplete or contains a minor omission."
+    },
+    "missing": {
+      "marks": 0,
+      "description": "The concept is absent or fundamentally incorrect."
+    }
+  },
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "description": "Explains the meaning of Newton's Second Law.",
+      "expected_concepts": [
+        "Force produces a change in motion",
+        "Acceleration is related to the net force acting on an object"
+      ],
+      "max_marks": 2
+    },
+    {
+      "criterion_id": "C2",
+      "description": "Explains the relationship between force, mass and acceleration.",
+      "expected_concepts": [
+        "Acceleration is directly proportional to net force for constant mass",
+        "Acceleration is inversely proportional to mass for a fixed net force"
+      ],
+      "max_marks": 2
+    },
+    {
+      "criterion_id": "C3",
+      "description": "States or derives the mathematical expression of Newton's Second Law.",
+      "expected_concepts": [
+        "F = ma",
+        "Net force equals mass multiplied by acceleration",
+        "A valid derivation or the correct stated formula"
+      ],
+      "acceptable_alternatives": [
+        "F = delta_p / delta_t for the general momentum form"
+      ],
+      "max_marks": 2
+    },
+    {
+      "criterion_id": "C4",
+      "description": "Explains the quantities and units in the mathematical expression.",
+      "expected_concepts": [
+        "F represents net force, measured in newtons (N)",
+        "m represents mass, measured in kilograms (kg)",
+        "a represents acceleration, measured in metres per second squared (m/s^2)"
+      ],
+      "max_marks": 2
+    },
+    {
+      "criterion_id": "C5",
+      "description": "Provides a suitable real-life example illustrating the law.",
+      "expected_concepts": [
+        "A relevant everyday situation involving force and acceleration",
+        "An explanation connecting the example to the relationship between force, mass and acceleration"
+      ],
+      "max_marks": 2
+    }
+  ],
+  "scoring_notes": [
+    "Each criterion is evaluated independently.",
+    "A correct statement of F = ma is sufficient; a derivation is not compulsory.",
+    "F = ma is the constant-mass form of Newton's Second Law.",
+    "Do not require the general momentum form unless it is part of the expected Grade 9 syllabus or marking scheme.",
+    "A suitable example should explain the relevant physical relationship, not merely name an object or situation.",
+    "The proposed scoring levels must be reviewed before they are treated as the final reference rubric."
+  ]
+}
