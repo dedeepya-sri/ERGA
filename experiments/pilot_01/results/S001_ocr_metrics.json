@@ -1,0 +1,24 @@
+{
+  "response_id": "S001",
+  "image": "S001.jpeg",
+  "reference_type": "original_typed_answers",
+  "reference_text": "Newton's Second Law states that the rate of change of momentum of an object is directly proportional to the net external force applied to it and takes place in the direction of the force. For a constant mass, the mathematical expression is F = ma, where F is force, m is mass and a is acceleration. For example, when we push a trolley with greater force, it accelerates more.",
+  "results": [
+    {
+      "engine": "tesseract",
+      "text": ",\nNerton’s Second Low stokes the\\ re vote 9 Change al Mementur |\n| an objel 1s diveclly proporkonal bo Ane nest external force |\napplied to i and Asker place ne diveclion of the fpree Fe\nO (onstani mass , dhe mnathematcol enipresston -5 £ ma, where\nfF 15 jorce om is mass and a \\s atce\\ evakion - Fs example,\npoem ye push oO Wy oMley vorth Qreakey \\orte, V+ atcelerates More.",
+      "confidence": 0.4646,
+      "time_seconds": 2.342,
+      "cer": 0.2907,
+      "wer": 0.8116
+    },
+    {
+      "engine": "trocr",
+      "text": "a b. Healey's wife and the first wife\n1942 43\nIt is force , in is mass and a is acceleration for example .\nwhen we push a trolley with greater force , it accelerates more .",
+      "confidence": 0.5713,
+      "time_seconds": 29.758,
+      "cer": 0.632,
+      "wer": 0.7826
+    }
+  ]
+}

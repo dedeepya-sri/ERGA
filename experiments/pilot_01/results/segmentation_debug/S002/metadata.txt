@@ -1,0 +1,4 @@
+Image: S002
+Detected segments: 1
+
+Line 1: line_01.png, left=0, top=58, width=6884, height=2409

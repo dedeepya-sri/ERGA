@@ -1,0 +1,83 @@
+
+{
+  "dataset_id": "pilot01_newtons_second_law",
+  "question_id": "pilot01_q01",
+  "reference_type": "original_typed_answers",
+  "responses": [
+    {
+      "response_id": "S001",
+      "original_answer_number": 1,
+      "text": "Newton's Second Law states that the rate of change of momentum of an object is directly proportional to the net external force applied to it and takes place in the direction of the force. For a constant mass, the mathematical expression is F = ma, where F is force, m is mass and a is acceleration. For example, when we push a trolley with greater force, it accelerates more."
+    },
+    {
+      "response_id": "S002",
+      "original_answer_number": 2,
+      "text": "According to Newton's Second Law, an object's acceleration depends on the net force applied and its mass. If we increase the force, acceleration increases, while increasing the mass decreases acceleration for the same force. Its formula is F = ma. For example, an empty shopping cart is easier to accelerate than a fully loaded cart."
+    },
+    {
+      "response_id": "S003",
+      "original_answer_number": 3,
+      "text": "Newton's Second Law gives the relationship between force and acceleration. It can be written as F = ma for constant mass. Here, F represents the net force in Newtons, m represents mass in kilograms and a represents acceleration in metres per second squared. A football moves faster when it is kicked with a greater force."
+    },
+    {
+      "response_id": "S004",
+      "original_answer_number": 4,
+      "text": "Newton's Second Law states that force is equal to the rate of change of momentum. Mathematically, F = dp/dt. Since momentum is mass multiplied by velocity, for constant mass it becomes F = ma. When a person pushes a stationary bicycle, the applied force causes it to accelerate."
+    },
+    {
+      "response_id": "S005",
+      "original_answer_number": 5,
+      "text": "Newton's Second Law explains how force changes the motion of an object. Acceleration is directly proportional to the net force and inversely proportional to the mass. The formula is F = ma. For example, if the same force is applied to a bicycle and a heavy truck, the bicycle will have greater acceleration because its mass is smaller."
+    },
+    {
+      "response_id": "S006",
+      "original_answer_number": 6,
+      "text": "Newton's Second Law is represented by F = ma. F is force, m is mass and a is acceleration. It explains the relationship between force and acceleration."
+    },
+    {
+      "response_id": "S007",
+      "original_answer_number": 7,
+      "text": "Newton's Second Law states that when force is applied to an object, its velocity changes. More force produces more change in motion."
+    },
+    {
+      "response_id": "S008",
+      "original_answer_number": 8,
+      "text": "Newton's Second Law states that acceleration is directly proportional to force and inversely proportional to mass. The formula is F = ma, where F is force, m is acceleration and a is mass."
+    },
+    {
+      "response_id": "S009",
+      "original_answer_number": 9,
+      "text": "Newton's Second Law says that an object moves faster when more force is applied. For example, when we kick a football harder, it travels faster. A heavier object requires more force to move."
+    },
+    {
+      "response_id": "S010",
+      "original_answer_number": 11,
+      "text": "Newton's Second Law states that force is related to the change in momentum of an object. Momentum depends on mass and velocity. It explains why applying force changes the motion of objects."
+    },
+    {
+      "response_id": "S011",
+      "original_answer_number": 13,
+      "text": "Newton's Second Law states that force is equal to mass divided by acceleration. Its formula is F = m/a. If mass increases, force decreases."
+    },
+    {
+      "response_id": "S012",
+      "original_answer_number": 15,
+      "text": "Newton's Second Law states that acceleration decreases when the applied force increases. Heavy objects always move faster than lighter objects."
+    },
+    {
+      "response_id": "S013",
+      "original_answer_number": 17,
+      "text": "Newton's Second Law states that every object attracts another object with gravitational force. The force depends on the distance between the objects."
+    },
+    {
+      "response_id": "S014",
+      "original_answer_number": 18,
+      "text": "Newton's Second Law is F = ma."
+    },
+    {
+      "response_id": "S015",
+      "original_answer_number": 19,
+      "text": "Newton was a scientist who discovered three laws of motion. These laws are used in physics to understand how objects move. He also contributed to mathematics and gravity."
+    }
+  ]
+}

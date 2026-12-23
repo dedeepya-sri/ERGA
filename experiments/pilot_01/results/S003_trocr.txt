@@ -1,0 +1,8 @@
+Newton's Second Law gives the relationship .
+between force and acceleration . It can be
+written as FEMA for constant mass . Here ,
+if represents the net force in Newlons ,
+in represents mass in kilograms and represents
+accluration in metres per second squared .
+A football moves faster when it is kicked
+with a greater force .
