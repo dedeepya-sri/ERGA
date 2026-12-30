@@ -5,13 +5,13 @@
     "summary": {
       "successful_images": 15,
       "failed_images": 0,
-      "mean_image_cer": 0.38050891848169893,
-      "mean_image_wer": 0.8180027918340013,
-      "corpus_cer": 0.3579891130323407,
-      "corpus_wer": 0.7842401500938087,
+      "mean_image_cer": 0.3736111834096331,
+      "mean_image_wer": 0.8119421857733952,
+      "corpus_cer": 0.35181031720602374,
+      "corpus_wer": 0.7786116322701688,
       "mean_confidence": 0.4899933333333332,
-      "mean_time_seconds": 2.5292399999999997,
-      "total_time_seconds": 37.938599999999994
+      "mean_time_seconds": 1.722326666666667,
+      "total_time_seconds": 25.834900000000005
     },
     "individual_results": [
       {
@@ -21,7 +21,7 @@
         "reference_text": "Newton's Second Law states that the rate of change of momentum of an object is directly proportional to the net external force applied to it and takes place in the direction of the force. For a constant mass, the mathematical expression is F = ma, where F is force, m is mass and a is acceleration. For example, when we push a trolley with greater force, it accelerates more.",
         "extracted_text": ",\nNerton’s Second Low stokes the\\ re vote 9 Change al Mementur |\n| an objel 1s diveclly proporkonal bo Ane nest external force |\napplied to i and Asker place ne diveclion of the fpree Fe\nO (onstani mass , dhe mnathematcol enipresston -5 £ ma, where\nfF 15 jorce om is mass and a \\s atce\\ evakion - Fs example,\npoem ye push oO Wy oMley vorth Qreakey \\orte, V+ atcelerates More.",
         "confidence": 0.4646,
-        "time_seconds": 4.1233,
+        "time_seconds": 3.0028,
         "cer": 0.2906666666666667,
         "wer": 0.8115942028985508,
         "status": "success"
@@ -33,7 +33,7 @@
         "reference_text": "According to Newton's Second Law, an object's acceleration depends on the net force applied and its mass. If we increase the force, acceleration increases, while increasing the mass decreases acceleration for the same force. Its formula is F = ma. For example, an empty shopping cart is easier to accelerate than a fully loaded cart.",
         "extracted_text": "Pceotatimg 2 Nevstin'. Becond aus cw Abfec, aceleneci\nChums on She MK fee LE omck Be ras, Sp\n8 fey mee oe 1 econ Ne",
         "confidence": 0.2284,
-        "time_seconds": 13.7399,
+        "time_seconds": 10.5401,
         "cer": 0.7897897897897898,
         "wer": 0.9818181818181818,
         "status": "success"
@@ -45,7 +45,7 @@
         "reference_text": "Newton's Second Law gives the relationship between force and acceleration. It can be written as F = ma for constant mass. Here, F represents the net force in Newtons, m represents mass in kilograms and a represents acceleration in metres per second squared. A football moves faster when it is kicked with a greater force.",
         "extracted_text": "Newton's Second Law Hives the velationshi >\nbetween force and accelevation. Ft can be\nprittert AS Fama for constant mass. Here,\nEF + epresents the net force in Kevstems,\nwe Vep resents qwiass mM kilograms and YEP eseutys\nacclevation jn metres PA second squaved:\nA football move faster when ib Bs Kicked\npith a greater force",
         "confidence": 0.5902,
-        "time_seconds": 2.5839,
+        "time_seconds": 1.589,
         "cer": 0.18691588785046728,
         "wer": 0.5818181818181818,
         "status": "success"
@@ -57,7 +57,7 @@
         "reference_text": "Newton's Second Law states that force is equal to the rate of change of momentum. Mathematically, F = dp/dt. Since momentum is mass multiplied by velocity, for constant mass it becomes F = ma. When a person pushes a stationary bicycle, the applied force causes it to accelerate.",
         "extracted_text": "Austora werencd “aur alate, rat fotee 2a enpral\nAp Ane rade 4 charge d momen lum Mather atheally,\nEe dpfdt. sfdice momentum i man mmullipcd Lay\nvelo ly, fr com Cant mast at becemes Fema uthen a\nposes pushes a stalonary snuyda, (ne opplied foite\nKausen at fo Ottelorake",
         "confidence": 0.3773,
-        "time_seconds": 0.8838,
+        "time_seconds": 0.476,
         "cer": 0.38848920863309355,
         "wer": 0.9375,
         "status": "success"
@@ -69,7 +69,7 @@
         "reference_text": "Newton's Second Law explains how force changes the motion of an object. Acceleration is directly proportional to the net force and inversely proportional to the mass. The formula is F = ma. For example, if the same force is applied to a bicycle and a heavy truck, the bicycle will have greater acceleration because its mass is smaller.",
         "extracted_text": "Newtons Second Law explains hou force changes\nthe motion of an object Accelevatian is\naivectly proportional to the net force and\ninversely proportional to the moss: the formula\nis Fama. Fos example, if the Same fovce is\nGpplicd toa bicycle and a heavy Atvuck , the\nbicycle Will Rave qveates accelevation because\nifS mass iS Smaller:",
         "confidence": 0.7541,
-        "time_seconds": 1.2457,
+        "time_seconds": 0.6704,
         "cer": 0.11940298507462686,
         "wer": 0.603448275862069,
         "status": "success"
@@ -81,7 +81,7 @@
         "reference_text": "Newton's Second Law is represented by F = ma. F is force, m is mass and a is acceleration. It explains the relationship between force and acceleration.",
         "extracted_text": "Newton’s Second Law isc wep resented\nby F=™ma,F is force, Mm fs mass and\nQ iS acceleTAtion TH CADIAINS the\nSELAMONShHIp between force A accelevatoy.",
         "confidence": 0.556,
-        "time_seconds": 2.9484,
+        "time_seconds": 2.027,
         "cer": 0.2980132450331126,
         "wer": 0.7407407407407407,
         "status": "success"
@@ -93,7 +93,7 @@
         "reference_text": "Newton's Second Law states that when force is applied to an object, its velocity changes. More force produces more change in motion.",
         "extracted_text": "(estore Poecond dow mare rary",
         "confidence": 0.372,
-        "time_seconds": 2.2285,
+        "time_seconds": 1.2929,
         "cer": 0.8484848484848485,
         "wer": 1.0,
         "status": "success"
@@ -102,12 +102,12 @@
         "response_id": "S008",
         "image": "S008.jpeg",
         "engine": "tesseract",
-        "reference_text": "Newton's Second Law states that acceleration is directly proportional to force and inversely proportional to mass. The formula is F = ma, where F is force, m is acceleration and a is mass.",
+        "reference_text": "Newton's second law states that acceleration is directly proportional to force and inversely proportional to mass. The formula is F = ma where F = force, a is mass and m is acceleration.",
         "extracted_text": "Newton's second ow sates “hat necelemdoin\nis derectly Pepertional force ane invenely\nbyporhonal ty mass.\nThe formula % Fame where 6. hue,\nOB mass and m% acceleration.",
         "confidence": 0.5519,
-        "time_seconds": 1.058,
-        "cer": 0.3776595744680851,
-        "wer": 0.8484848484848485,
+        "time_seconds": 0.6891,
+        "cer": 0.27419354838709675,
+        "wer": 0.7575757575757576,
         "status": "success"
       },
       {
@@ -117,7 +117,7 @@
         "reference_text": "Newton's Second Law says that an object moves faster when more force is applied. For example, when we kick a football harder, it travels faster. A heavier object requires more force to move.",
         "extracted_text": "Newton's Second Law SONS that an abject\nmoves faster when More forvce iS applied:\nFos example, when we Kick a football\nhoy her . it travels fasten. A heavier obyect\nYequveS mose force to youve",
         "confidence": 0.7349,
-        "time_seconds": 1.0728,
+        "time_seconds": 0.6109,
         "cer": 0.1631578947368421,
         "wer": 0.5151515151515151,
         "status": "success"
@@ -129,7 +129,7 @@
         "reference_text": "Newton's Second Law states that force is related to the change in momentum of an object. Momentum depends on mass and velocity. It explains why applying force changes the motion of objects.",
         "extracted_text": "Newton's Seemd Law states +fat farce 6s\nvelated fo the change In momextur af an\nchiect- Hormentum depends on mass are\nyelod by. Jb explains why applymp force\nchanges the mgiton of objects.",
         "confidence": 0.5806,
-        "time_seconds": 1.8265,
+        "time_seconds": 1.0862,
         "cer": 0.19576719576719576,
         "wer": 0.59375,
         "status": "success"
@@ -141,7 +141,7 @@
         "reference_text": "Newton's Second Law states that force is equal to mass divided by acceleration. Its formula is F = m/a. If mass increases, force decreases.",
         "extracted_text": "Ncwtar Secwrd Jaw Shata thal\ntort iS Cqurel td mass ivi ded\nLy acceludion. qs former io\nFos BL. Tf pass in cveasey forte\nUEC.",
         "confidence": 0.3328,
-        "time_seconds": 0.9833,
+        "time_seconds": 0.5671,
         "cer": 0.4244604316546763,
         "wer": 0.9583333333333334,
         "status": "success"
@@ -153,7 +153,7 @@
         "reference_text": "Newton's Second Law states that acceleration decreases when the applied force increases. Heavy objects always move faster than lighter objects.",
         "extracted_text": "|\nNewt's second Law sigeec trot |\nAcceleration decVeages when the cpplieg\nLovee INeFeasec, heavy e@bjects Always |\nNIOVE Losey thay Lightey Objects. |",
         "confidence": 0.4696,
-        "time_seconds": 2.9564,
+        "time_seconds": 2.0382,
         "cer": 0.34265734265734266,
         "wer": 0.85,
         "status": "success"
@@ -165,7 +165,7 @@
         "reference_text": "Newton's Second Law states that every object attracts another object with gravitational force. The force depends on the distance between the objects.",
         "extracted_text": "Newtons cocend law ckLes ial ever\nphiecl altzacl encthey obvetl\ntu)? cpravibetronel forle.- The foyle\ndepouds om dictate belveon of, choc.",
         "confidence": 0.2943,
-        "time_seconds": 0.9207,
+        "time_seconds": 0.4461,
         "cer": 0.4429530201342282,
         "wer": 0.9545454545454546,
         "status": "success"
@@ -177,7 +177,7 @@
         "reference_text": "Newton's Second Law is F = ma.",
         "extracted_text": "Newtons second lac. ws .Fem~\n. . . '",
         "confidence": 0.5011,
-        "time_seconds": 0.5952,
+        "time_seconds": 0.3738,
         "cer": 0.5333333333333333,
         "wer": 1.1428571428571428,
         "status": "success"
@@ -189,7 +189,7 @@
         "reference_text": "Newton was a scientist who discovered three laws of motion. These laws are used in physics to understand how objects move. He also contributed to mathematics and gravity.",
         "extracted_text": "Mewton ao4 a siccnrtut who duscovered thre\nlnws Of motion Thur tort ore used in phytics to\nundeutoand how oljects move. He oso tmlicbuted\nzm mathemabea ond eaves:",
         "confidence": 0.5421,
-        "time_seconds": 0.7722,
+        "time_seconds": 0.4253,
         "cer": 0.3058823529411765,
         "wer": 0.75,
         "status": "success"
@@ -200,13 +200,13 @@
     "summary": {
       "successful_images": 15,
       "failed_images": 0,
-      "mean_image_cer": 0.6126088720888626,
+      "mean_image_cer": 0.6131503195074548,
       "mean_image_wer": 0.8995422391618043,
-      "corpus_cer": 0.5728466218379763,
+      "corpus_cer": 0.5732137135533483,
       "corpus_wer": 0.7842401500938087,
       "mean_confidence": 0.6661800000000001,
-      "mean_time_seconds": 15.31828666666667,
-      "total_time_seconds": 229.77430000000007
+      "mean_time_seconds": 11.532626666666667,
+      "total_time_seconds": 172.98940000000002
     },
     "individual_results": [
       {
@@ -216,7 +216,7 @@
         "reference_text": "Newton's Second Law states that the rate of change of momentum of an object is directly proportional to the net external force applied to it and takes place in the direction of the force. For a constant mass, the mathematical expression is F = ma, where F is force, m is mass and a is acceleration. For example, when we push a trolley with greater force, it accelerates more.",
         "extracted_text": "a b. Healey's wife and the first wife\n1942 43\nIt is force , in is mass and a is acceleration for example .\nwhen we push a trolley with greater force , it accelerates more .",
         "confidence": 0.5713,
-        "time_seconds": 55.196,
+        "time_seconds": 37.402,
         "cer": 0.632,
         "wer": 0.782608695652174,
         "status": "success"
@@ -228,7 +228,7 @@
         "reference_text": "According to Newton's Second Law, an object's acceleration depends on the net force applied and its mass. If we increase the force, acceleration increases, while increasing the mass decreases acceleration for the same force. Its formula is F = ma. For example, an empty shopping cart is easier to accelerate than a fully loaded cart.",
         "extracted_text": "0 0",
         "confidence": 0.5615,
-        "time_seconds": 13.4249,
+        "time_seconds": 10.6071,
         "cer": 0.996996996996997,
         "wer": 1.0,
         "status": "success"
@@ -240,7 +240,7 @@
         "reference_text": "Newton's Second Law gives the relationship between force and acceleration. It can be written as F = ma for constant mass. Here, F represents the net force in Newtons, m represents mass in kilograms and a represents acceleration in metres per second squared. A football moves faster when it is kicked with a greater force.",
         "extracted_text": "Newton's Second Law gives the relationship .\nbetween force and acceleration . It can be\nwritten as FEMA for constant mass . Here ,\nif represents the net force in Newlons ,\nin represents mass in kilograms and represents\naccluration in metres per second squared .\nA football moves faster when it is kicked\nwith a greater force .",
         "confidence": 0.9247,
-        "time_seconds": 29.8684,
+        "time_seconds": 23.5743,
         "cer": 0.08722741433021806,
         "wer": 0.41818181818181815,
         "status": "success"
@@ -252,7 +252,7 @@
         "reference_text": "Newton's Second Law states that force is equal to the rate of change of momentum. Mathematically, F = dp/dt. Since momentum is mass multiplied by velocity, for constant mass it becomes F = ma. When a person pushes a stationary bicycle, the applied force causes it to accelerate.",
         "extracted_text": "Newton's second four states that fore- is equal\nto the rate of change of momentum ratherratically ,\n( dptdt . since momentum is mass multiplied by\nvolody , for constant mass it becomes FEMA When a\nperson pushes a stationary bicycle , the applied force\ncauses it to accelerate 1 000 000",
         "confidence": 0.7974,
-        "time_seconds": 25.484,
+        "time_seconds": 20.1435,
         "cer": 0.15827338129496402,
         "wer": 0.5416666666666666,
         "status": "success"
@@ -264,7 +264,7 @@
         "reference_text": "Newton's Second Law explains how force changes the motion of an object. Acceleration is directly proportional to the net force and inversely proportional to the mass. The formula is F = ma. For example, if the same force is applied to a bicycle and a heavy truck, the bicycle will have greater acceleration because its mass is smaller.",
         "extracted_text": "0 0",
         "confidence": 0.5185,
-        "time_seconds": 2.0839,
+        "time_seconds": 1.7489,
         "cer": 0.9970149253731343,
         "wer": 1.0,
         "status": "success"
@@ -276,7 +276,7 @@
         "reference_text": "Newton's Second Law is represented by F = ma. F is force, m is mass and a is acceleration. It explains the relationship between force and acceleration.",
         "extracted_text": "Newton's second law is represented\nby FEMA . F is force , in is mass and\na is acceleration . It explains the 1/\nrelationship between force and acceleration .\n0 0",
         "confidence": 0.7763,
-        "time_seconds": 18.6252,
+        "time_seconds": 13.7633,
         "cer": 0.1390728476821192,
         "wer": 0.6666666666666666,
         "status": "success"
@@ -288,7 +288,7 @@
         "reference_text": "Newton's Second Law states that when force is applied to an object, its velocity changes. More force produces more change in motion.",
         "extracted_text": "I mean\n0 0",
         "confidence": 0.4478,
-        "time_seconds": 4.6473,
+        "time_seconds": 3.7154,
         "cer": 0.9545454545454546,
         "wer": 1.0,
         "status": "success"
@@ -297,11 +297,11 @@
         "response_id": "S008",
         "image": "S008.jpeg",
         "engine": "trocr",
-        "reference_text": "Newton's Second Law states that acceleration is directly proportional to force and inversely proportional to mass. The formula is F = ma, where F is force, m is acceleration and a is mass.",
+        "reference_text": "Newton's second law states that acceleration is directly proportional to force and inversely proportional to mass. The formula is F = ma where F = force, a is mass and m is acceleration.",
         "extracted_text": "# all people into the acceleration\nThis formula and former emblematic-five ,",
         "confidence": 0.5823,
-        "time_seconds": 7.1372,
-        "cer": 0.7553191489361702,
+        "time_seconds": 5.9063,
+        "cer": 0.7634408602150538,
         "wer": 0.9393939393939394,
         "status": "success"
       },
@@ -312,7 +312,7 @@
         "reference_text": "Newton's Second Law says that an object moves faster when more force is applied. For example, when we kick a football harder, it travels faster. A heavier object requires more force to move.",
         "extracted_text": "0 0",
         "confidence": 0.4149,
-        "time_seconds": 2.121,
+        "time_seconds": 1.6894,
         "cer": 0.9947368421052631,
         "wer": 1.0,
         "status": "success"
@@ -324,7 +324,7 @@
         "reference_text": "Newton's Second Law states that force is related to the change in momentum of an object. Momentum depends on mass and velocity. It explains why applying force changes the motion of objects.",
         "extracted_text": "Newton's Second Law states that force is\nrelated to the change in momentum of an\nobject .momentum depends on mass ons\nrelocity . It explains why applying force\nchanges the motion of objects .",
         "confidence": 0.9414,
-        "time_seconds": 19.2023,
+        "time_seconds": 14.7269,
         "cer": 0.06349206349206349,
         "wer": 0.34375,
         "status": "success"
@@ -336,7 +336,7 @@
         "reference_text": "Newton's Second Law states that force is equal to mass divided by acceleration. Its formula is F = m/a. If mass increases, force decreases.",
         "extracted_text": "fricuation experienced labour states , that\nby acceleration . Its formula is\nFurcast . \" It mass increases , force",
         "confidence": 0.7385,
-        "time_seconds": 11.3562,
+        "time_seconds": 8.5516,
         "cer": 0.539568345323741,
         "wer": 0.8333333333333334,
         "status": "success"
@@ -348,7 +348,7 @@
         "reference_text": "Newton's Second Law states that acceleration decreases when the applied force increases. Heavy objects always move faster than lighter objects.",
         "extracted_text": "32 I",
         "confidence": 0.4582,
-        "time_seconds": 4.0372,
+        "time_seconds": 2.97,
         "cer": 0.993006993006993,
         "wer": 1.0,
         "status": "success"
@@ -360,7 +360,7 @@
         "reference_text": "Newton's Second Law states that every object attracts another object with gravitational force. The force depends on the distance between the objects.",
         "extracted_text": "Newton's second law states that every\nobine gravitational factor . therefore\ndepends on distance between the objects .",
         "confidence": 0.795,
-        "time_seconds": 10.2631,
+        "time_seconds": 8.1188,
         "cer": 0.3288590604026846,
         "wer": 0.6818181818181818,
         "status": "success"
@@ -372,7 +372,7 @@
         "reference_text": "Newton's Second Law is F = ma.",
         "extracted_text": "\" Newton's second loss . is . Ferre-\n0 0 0 0 0 0 0 0 0 0 0 0 0 0 0",
         "confidence": 0.5581,
-        "time_seconds": 11.037,
+        "time_seconds": 8.4661,
         "cer": 1.4666666666666666,
         "wer": 2.857142857142857,
         "status": "success"
@@ -384,7 +384,7 @@
         "reference_text": "Newton was a scientist who discovered three laws of motion. These laws are used in physics to understand how objects move. He also contributed to mathematics and gravity.",
         "extracted_text": "Newton was a scientist who discovered more .\nlaws of motion . These laws are used in physics to\nunderstand how objects more . He also contributed\nso mathematics and gravely .",
         "confidence": 0.9068,
-        "time_seconds": 15.2906,
+        "time_seconds": 11.6058,
         "cer": 0.08235294117647059,
         "wer": 0.42857142857142855,
         "status": "success"

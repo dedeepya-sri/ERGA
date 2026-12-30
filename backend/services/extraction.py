@@ -178,13 +178,20 @@ def extract_from_pdf(path: Path, config: Config) -> ExtractionResult:
         engine = get_ocr_engine(config)
         ocr_engine_name = engine.name
         for pg in pages_needing_ocr:
-            processed = preprocess_for_ocr(images[pg], denoise_method=config.ocr.denoise_method)
+            processed = (
+                images[pg]
+                if engine.name == "paddleocr"
+                else preprocess_for_ocr(
+                    images[pg],
+                    denoise_method=config.ocr.denoise_method,
+                    )
+                    )
             page_result = _recognize_with_clear_error(
                 engine,
-                processed,
-                pg,
-                config,
-            )   
+                  processed,
+                  pg,
+                  config,
+                  )
             ocr_lines[pg] = [
                 NormalizedLine(text=line.text, page=pg, bbox=line.bbox, confidence=line.confidence)
                 for line in page_result.lines
@@ -289,7 +296,14 @@ def _ocr_images(images: list[np.ndarray], config: Config, engine_suffix: str) ->
     page_confidences: list[float] = []
 
     for i, image in enumerate(images, start=1):
-        processed = preprocess_for_ocr(image, denoise_method=config.ocr.denoise_method)
+        processed = (
+            image
+            if engine.name == "paddleocr"
+            else preprocess_for_ocr(
+                image,
+                denoise_method=config.ocr.denoise_method,
+                )
+                )
         try:
             page_result = _recognize_with_clear_error(
                 engine,

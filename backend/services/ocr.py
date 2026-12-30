@@ -118,23 +118,104 @@ class TesseractOCREngine(OCREngine):
 
 
 class PaddleOCREngine(OCREngine):
-    """
-    Extension point for PaddleOCR (Section 38 names it as an alternative
-    starting point). Not implemented here: paddleocr downloads its
-    detection/recognition models from Baidu/Paddle model servers, which
-    this sandbox's egress allowlist does not include, so a working
-    implementation cannot be verified in this build. To enable it: install
-    `paddleocr`/`paddlepaddle`, implement `recognize()` below against their
-    `PaddleOCR(...).ocr(image)` API, and set ocr.engine: paddleocr in
-    model_config.yaml in an environment with model access.
-    """
+    """PaddleOCR implementation using PP-OCRv6."""
 
     name = "paddleocr"
 
-    def recognize(self, image: np.ndarray, page: int, lang: str, psm: int) -> OCRPageResult:
-        raise NotImplementedError(
-            "PaddleOCR support is not implemented in this build (see the "
-            "class docstring in services/ocr.py). Use ocr.engine: tesseract."
+    _ocr_instance = None
+
+    def _get_ocr(self):
+        if PaddleOCREngine._ocr_instance is None:
+            from paddleocr import PaddleOCR
+
+            PaddleOCREngine._ocr_instance = PaddleOCR(
+                use_doc_orientation_classify=False,
+                use_doc_unwarping=False,
+                use_textline_orientation=False,
+                text_det_limit_side_len=1200,
+                text_det_limit_type="max",
+            )
+
+        return PaddleOCREngine._ocr_instance
+
+    def recognize(
+        self,
+        image: np.ndarray,
+        page: int,
+        lang: str = "eng",
+        psm: int = 6,
+    ) -> OCRPageResult:
+
+        ocr = self._get_ocr()
+        pages = ocr.predict(image)
+
+        lines = []
+        confidence_scores = []
+
+        for result in pages:
+            data = result.json
+            if callable(data):
+                data = data()
+
+            res = data.get("res", data)
+
+            texts = res.get("rec_texts", [])
+            scores = res.get("rec_scores", [])
+            polygons = res.get("rec_polys", [])
+
+            for index, text in enumerate(texts):
+                text = str(text).strip()
+
+                if not text:
+                    continue
+
+                confidence = (
+                    float(scores[index])
+                    if index < len(scores)
+                    else 0.0
+                )
+
+                bbox = {}
+
+                if index < len(polygons):
+                    polygon = np.asarray(
+                        polygons[index],
+                        dtype=float,
+                    )
+
+                    if polygon.ndim == 2 and polygon.shape[0] > 0:
+                        left = float(np.min(polygon[:, 0]))
+                        top = float(np.min(polygon[:, 1]))
+                        right = float(np.max(polygon[:, 0]))
+                        bottom = float(np.max(polygon[:, 1]))
+
+                        bbox = {
+                            "left": left,
+                            "top": top,
+                            "width": right - left,
+                            "height": bottom - top,
+                        }
+
+                lines.append(
+                    OCRLine(
+                        text=text,
+                        confidence=confidence,
+                        bbox=bbox,
+                    )
+                )
+
+                confidence_scores.append(confidence)
+
+        mean_confidence = (
+            sum(confidence_scores) / len(confidence_scores)
+            if confidence_scores
+            else 0.0
+        )
+
+        return OCRPageResult(
+            page=page,
+            lines=lines,
+            mean_confidence=mean_confidence,
         )
 
 

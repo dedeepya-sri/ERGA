@@ -15,6 +15,9 @@ sys.path.insert(0, str(BACKEND))
 
 from services.ocr import TesseractOCREngine
 from services.ocr_trocr import TrOCREngine
+import pytesseract
+
+pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
 
 
 PILOT_DIR = ROOT / "experiments" / "pilot_01"
