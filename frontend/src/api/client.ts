@@ -9,6 +9,7 @@ import type {
   RubricCriterionDraft,
   RubricValidation,
   Submission,
+  AssessmentSubmissions,
 } from "./types";
 
 const API_BASE = import.meta.env.VITE_API_BASE ?? "http://localhost:8000";
@@ -50,6 +51,8 @@ export const api = {
   // ---- assessments ----
   listAssessments: () => request<Assessment[]>("/api/assessments"),
   getAssessment: (id: number) => request<AssessmentDetail>(`/api/assessments/${id}`),
+  getAssessmentSubmissions: (id: number) =>
+  request<AssessmentSubmissions>(`/api/assessments/${id}/submissions`),
   createAssessment: (data: { name: string; subject?: string }) =>
     request<Assessment>("/api/assessments", { method: "POST", body: JSON.stringify(data) }),
   deleteAssessment: (id: number) => request<void>(`/api/assessments/${id}`, { method: "DELETE" }),

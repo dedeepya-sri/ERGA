@@ -150,3 +150,24 @@ export interface DashboardStats {
 // update these too (a future improvement would be to serve them from
 // GET /api/health so the UI never drifts from the config file).
 export const NLI_THRESHOLDS = { partialMin: 0.32, supportedMin: 0.62 };
+export interface AssessmentSubmissionEntry {
+  submission_id: number;
+  student_identifier: string | null;
+  question_id: number;
+  question_text: string;
+  submitted_at: string;
+  input_type: "typed" | "pdf" | "scan" | "handwritten";
+  graded: boolean;
+  total_marks: number;
+  awarded_marks: number | null;
+  final_marks: number | null;
+  review_required: boolean;
+  recognition_confidence: number | null;
+  grading_confidence: number | null;
+}
+
+export interface AssessmentSubmissions {
+  assessment_id: number;
+  assessment_name: string;
+  submissions: AssessmentSubmissionEntry[];
+}

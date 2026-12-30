@@ -7,6 +7,7 @@ import RubricBuilder from "./pages/RubricBuilder";
 import AnswerUpload from "./pages/AnswerUpload";
 import GradingResult from "./pages/GradingResult";
 import FacultyReview from "./pages/FacultyReview";
+import AllAssessments from "./pages/AllAssessments";
 
 export default function App() {
   return (
@@ -16,6 +17,7 @@ export default function App() {
         <main className="app-main">
           <Routes>
             <Route path="/" element={<Dashboard />} />
+            <Route path="/assessments" element={<AllAssessments />} />
             <Route path="/assessments/new" element={<CreateAssessment />} />
             <Route path="/assessments/:assessmentId" element={<AssessmentDetail />} />
             <Route path="/questions/:questionId/rubric" element={<RubricBuilder />} />

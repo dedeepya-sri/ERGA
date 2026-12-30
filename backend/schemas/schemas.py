@@ -188,7 +188,29 @@ class ReviewCreate(BaseModel):
     reason: str | None = None
     reviewer: str | None = None
 
+# -------------------------- Assessment submissions --------------------------
 
+
+class AssessmentSubmissionEntry(BaseModel):
+    submission_id: int
+    student_identifier: str | None
+    question_id: int
+    question_text: str
+    submitted_at: dt.datetime
+    input_type: InputType
+    graded: bool
+    total_marks: float
+    awarded_marks: float | None
+    final_marks: float | None
+    review_required: bool
+    recognition_confidence: float | None
+    grading_confidence: float | None
+
+
+class AssessmentSubmissionsOut(BaseModel):
+    assessment_id: int
+    assessment_name: str
+    submissions: list[AssessmentSubmissionEntry]
 # --------------------------------- Reports --------------------------------------
 
 

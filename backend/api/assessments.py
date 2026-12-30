@@ -4,9 +4,12 @@ from __future__ import annotations
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session, joinedload
 
+from config.settings import config
 from database.db import get_db
-from database.models import Assessment, Question, RubricCriterion
+from database.models import Assessment, CriterionResult, Question, RubricCriterion, Submission
 from schemas.schemas import (
+    AssessmentSubmissionEntry,
+    AssessmentSubmissionsOut,
     AssessmentCreate,
     AssessmentDetail,
     AssessmentOut,
@@ -15,7 +18,8 @@ from schemas.schemas import (
     RubricCriterionCreate,
     RubricValidation,
 )
-
+from services.confidence import criterion_review_reasons, submission_review_decision
+from services.scoring import total_marks
 router = APIRouter(prefix="/api", tags=["assessments"])
 
 MARKS_TOLERANCE = 0.01
@@ -62,6 +66,126 @@ def get_assessment(assessment_id: int, db: Session = Depends(get_db)) -> Assessm
     if assessment is None:
         raise HTTPException(404, "Assessment not found")
     return assessment
+
+
+@router.get(
+    "/assessments/{assessment_id}/submissions",
+    response_model=AssessmentSubmissionsOut,
+)
+def list_assessment_submissions(
+    assessment_id: int, db: Session = Depends(get_db)
+) -> AssessmentSubmissionsOut:
+    assessment = db.query(Assessment).filter(Assessment.id == assessment_id).first()
+    if assessment is None:
+        raise HTTPException(404, "Assessment not found")
+
+    submissions = (
+        db.query(Submission)
+        .join(Question)
+        .options(
+            joinedload(Submission.question),
+            joinedload(Submission.extracted_answer),
+            joinedload(Submission.criterion_results).joinedload(CriterionResult.criterion),
+            joinedload(Submission.criterion_results).joinedload(CriterionResult.review),
+        )
+        .filter(Question.assessment_id == assessment_id)
+        .order_by(Submission.created_at.desc())
+        .all()
+    )
+
+    entries = []
+
+    for submission in submissions:
+        question = submission.question
+        criterion_results = submission.criterion_results
+        graded = bool(criterion_results)
+
+        extracted = submission.extracted_answer
+        recognition_confidence = (
+            extracted.recognition_confidence if extracted else None
+        )
+
+        awarded = None
+        final = None
+        grading_confidence = None
+        review_required = False
+
+        if graded:
+            grading_confidences = []
+            per_criterion_reasons = []
+
+            for cr in criterion_results:
+                grading_confidences.append(cr.grading_confidence)
+                reasons = criterion_review_reasons(
+                    f"C{cr.criterion_id} ({cr.criterion.description[:30]})",
+                    cr.grading_confidence,
+                    config.thresholds,
+                )
+                per_criterion_reasons.append(reasons)
+
+            if recognition_confidence is None:
+                recognition_confidence = 0.0
+
+            already_verified = bool(extracted and extracted.manually_corrected)
+            force_review = (
+                submission.input_type == "handwritten"
+                and config.ocr.handwriting_force_review
+                and not already_verified
+            )
+            force_reason = (
+                "Handwritten input — routed to faculty review pending verification"
+                if force_review
+                else None
+            )
+
+            decision = submission_review_decision(
+                recognition_confidence,
+                per_criterion_reasons,
+                config.thresholds,
+                force_review,
+                force_reason,
+            )
+
+            review_required = decision.review_required
+            grading_confidence = (
+                min(grading_confidences) if grading_confidences else 0.0
+            )
+
+            awarded = total_marks(
+                [cr.marks for cr in criterion_results],
+                config.scoring.round_ndigits,
+            )
+            final = total_marks(
+                [
+                    cr.review.faculty_marks if cr.review else cr.marks
+                    for cr in criterion_results
+                ],
+                config.scoring.round_ndigits,
+            )
+
+        entries.append(
+            AssessmentSubmissionEntry(
+                submission_id=submission.id,
+                student_identifier=submission.student_identifier,
+                question_id=question.id,
+                question_text=question.question_text,
+                submitted_at=submission.created_at,
+                input_type=submission.input_type,
+                graded=graded,
+                total_marks=question.max_marks,
+                awarded_marks=awarded,
+                final_marks=final,
+                review_required=review_required,
+                recognition_confidence=recognition_confidence,
+                grading_confidence=grading_confidence,
+            )
+        )
+
+    return AssessmentSubmissionsOut(
+        assessment_id=assessment.id,
+        assessment_name=assessment.name,
+        submissions=entries,
+    )
 
 
 @router.delete("/assessments/{assessment_id}", status_code=204)
